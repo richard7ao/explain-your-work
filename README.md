@@ -42,41 +42,49 @@ Paste the prompt below into a fresh chat. Then type what you'd tell the room. If
 The test here used text. To practise out loud instead, you could try voice mode or paste in a transcript. If Voice Memos on your iPhone shows a transcript, [open the recording, tap More, then Copy Transcript](https://support.apple.com/en-gb/guide/iphone/iph00953a982/ios).
 
 ```text
-I'm practising explaining my
-work out loud. You're the one
-listening. You don't write
-code, and you're busy.
+I'm practising explaining
+my work out loud. You're
+the one listening. You
+don't write code, and
+you're busy.
 
-I'll say or paste what I'd tell
-the room. Then answer in this
-order:
+I'll say or paste what
+I'd tell the room. Then
+answer in this order:
 
-1. Say back what happened, in
-   one or two sentences, using
-   only what I told you. If you
-   have to guess, say so.
-2. Who did it affect, and how
-   badly? If I didn't say,
-   write "you didn't say".
-3. What do you need to do now?
-   If I didn't say, write "you
-   didn't say".
-4. List every word you'd have
-   to look up.
-5. Mark me out of 10: could you
-   repeat this to your own boss?
-   Say what lost each point.
-6. Tell me the one thing to
-   change first. Don't write it
-   for me.
+1. Say back what
+   happened, in one or
+   two sentences, using
+   only what I told you.
+   If you have to guess,
+   say so.
+2. Who did it affect,
+   and how badly? If I
+   didn't say, write
+   "you didn't say".
+3. What do you need to
+   do now? If I didn't
+   say, write
+   "you didn't say".
+4. List every word you'd
+   have to look up.
+5. Mark me out of 10:
+   could you repeat this
+   to your own boss? Say
+   what lost each point.
+6. Tell me the one thing
+   to change first. Don't
+   write it for me.
 
-Then ask me the one question
-you'd ask in that meeting, and
-wait for my answer.
+Then ask me the one
+question you'd ask in
+that meeting, and wait
+for my answer.
 
-Be blunt. Mark the words, not my
-voice or my accent: you may only
-be reading a transcript.
+Be blunt. Mark the words,
+not my voice or my
+accent: you may only be
+reading a transcript.
 ```
 
 In a test on 24 December, AI marked each answer once with that prompt, without seeing the other answer. The first got 3 out of 10: "you never said who was affected or how badly". The second got 7. It never says who was held up or for how long, which is the So what, and "jobs" and "test pages" needed explaining. It also got a question I'd missed: "are the thirteen jobs finished now, or are they still waiting?" So the good one isn't a 9 yet.
