@@ -1,6 +1,6 @@
 # Explain your work like a 9
 
-My boss told me I need to articulate myself better. So I had my AI agents find the best free advice on it, and this page is the useful part. The advice isn't mine, so each bit says whose it is.
+My boss told me I need to articulate myself better. Here's a one-minute drill and two ways to explain a bug fix in a meeting.
 
 ## 1. One random word, one minute
 
@@ -22,7 +22,7 @@ Matt Abrahams teaches communication at Stanford. He uses [three questions, in th
 - **So what?** Who it held up, and how badly.
 - **Now what?** Whether it's fixed, what stops it coming back, and what you need from the room.
 
-Here's one fix told twice. It happened to my AI agents on 4 December. Both are practice answers, written for the AI in section 3 to mark.
+Here's one fix told twice. The problem came up on Friday 4 December. Both versions are practice answers. See what you'd give each out of ten before you get to section 3.
 
 > We were getting rate-limited on the Hobby plan because every push to a preview branch was triggering its own deployment, so the queue backed up. I've moved the previews into a monorepo with one project, set deploymentEnabled to false in the config, and batched it on a cron.
 
@@ -37,9 +37,9 @@ Two more things that help:
 
 ## 3. Let an AI mark you
 
-Say it to an AI in voice mode, or record it on your phone and paste in the words. On an iPhone, [Voice Memos writes them out for you](https://support.apple.com/en-gb/guide/iphone/iph00953a982/ios): open the recording, tap More, then Copy Transcript.
+Paste the prompt below into a fresh chat. Then type what you'd tell the room. If you want to compare two answers, start a new chat for the second one.
 
-Paste this in first:
+The test here used text. To practise out loud instead, you could try voice mode or paste in a transcript. If Voice Memos on your iPhone shows a transcript, [open the recording, tap More, then Copy Transcript](https://support.apple.com/en-gb/guide/iphone/iph00953a982/ios).
 
 ```text
 I'm practising explaining my
@@ -79,9 +79,9 @@ voice or my accent: you may only
 be reading a transcript.
 ```
 
-My agents ran it on the two versions above on 24 December, once each. The first got 3 out of 10: "you never said who was affected or how badly". The second got 7. It never says who was held up or for how long, which is the So what, and "jobs" and "test pages" needed explaining. It also got a question I'd missed: "are the thirteen jobs finished now, or are they still waiting?" So the good one isn't a 9 yet.
+In a test on 24 December, AI marked each answer once with that prompt, without seeing the other answer. The first got 3 out of 10: "you never said who was affected or how badly". The second got 7. It never says who was held up or for how long, which is the So what, and "jobs" and "test pages" needed explaining. It also got a question I'd missed: "are the thirteen jobs finished now, or are they still waiting?" So the good one isn't a 9 yet.
 
-There's something it couldn't see: neither version is quite right. It wasn't every push. Each test page went out again whenever it changed. And "we can't run out" is wrong. Once an hour is 24 a day at most, but my other sites use the same hundred, and so does anything urgent. An AI can tell you whether you were clear. It has no idea whether you were right, so check that part yourself before somebody repeats it to a client.
+There's something it missed in both. The first answer blames every push to a branch. What we know is that each test page went out again whenever it changed. And "we can't run out" is wrong. Once an hour is 24 a day at most, but my other sites use the same hundred, and so does anything urgent. An AI can tell you whether you were clear. It has no idea whether you were right, so check that part yourself before somebody repeats it to a client.
 
 It can't tell you that you mumbled, either, because it only has your words. And the mark can change from one chat to the next, so read the reasons and not the number.
 
